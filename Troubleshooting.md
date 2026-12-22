@@ -75,8 +75,10 @@ Still stuck? **Help → Report a problem** *(admin)* is the quickest way to get 
    is answering and gathers background jobs with a problem, failed jobs and errors from the last two
    days, the activity log, settings, the log file, and what it knows about the playlist you named.
 3. Read the summary. **Send it** files the full report privately with the maintainer under a report
-   ID (like `R-K7QM`) and opens an [issue](https://github.com/o51r15/StaticFree/issues) with the
-   summary only. **Download instead** saves the zip so you can look at it or attach it yourself.
+   ID (like `R-K7QM`). While **Open a public GitHub issue** is ticked (the default), it also opens an
+   [issue](https://github.com/o51r15/StaticFree/issues) with the summary only, so you can follow it;
+   untick it and nothing is posted publicly. **Download instead** saves the zip so you can look at it
+   or attach it yourself.
 
 What's never in a report: Plex tokens, PINs, the webhook key and the app's secret key, which are
 removed wherever they appear. Tick **Hide playlist titles and file paths** to swap names for
