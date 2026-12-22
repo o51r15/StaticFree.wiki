@@ -72,8 +72,10 @@ Still stuck? **Help → Report a problem** *(admin)* is the quickest way to get 
 
 1. Say what went wrong, roughly when, and which playlist if it's about one.
 2. Press **Put the report together**. It takes a few seconds: StaticFree checks that the Plex server
-   is answering and gathers background jobs with a problem, failed jobs and errors from the last two
-   days, the activity log, settings, the log file, and what it knows about the playlist you named.
+   is answering and how StaticFree reaches it, and gathers the libraries and people on the server,
+   background jobs with a problem, failed jobs and errors from the last two days, the activity log,
+   the settings in use, the log file, your browser's name, and what it knows about the playlist you
+   named, in anyone's playlists.
 3. Read the summary. **Send it** files the full report privately with the maintainer under a report
    ID (like `R-K7QM`). While **Open a public GitHub issue** is ticked (the default), it also opens an
    [issue](https://github.com/o51r15/StaticFree/issues) with the summary only, so you can follow it;
@@ -81,8 +83,10 @@ Still stuck? **Help → Report a problem** *(admin)* is the quickest way to get 
    or attach it yourself.
 
 What's never in a report: Plex tokens, PINs, the webhook key and the app's secret key, which are
-removed wherever they appear. Tick **Hide playlist titles and file paths** to swap names for
-placeholders (`title-3`, `folder-2`); the structure stays so the problem can still be followed.
+removed wherever they appear, and public IP addresses, which say where a server is, are replaced
+with `public-address`. Tick **Hide playlist titles, people's names and file paths** to swap them for
+placeholders (`title-3`, `person-1`, `folder-2`); the structure stays so the problem can still be
+followed.
 
 Each install has a random install ID (`I-…`, shown on the page) that only links your reports
 together. Reports you've sent are listed at the bottom of the Help page with their issue links.
