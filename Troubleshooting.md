@@ -66,8 +66,26 @@ Automation page. Items someone removed on purpose are never put back.
 The copy is kept updated from another playlist, and updates replace edits made to it. Edit the
 original, or stop updating the copy from the original's **⋯ → Copy to…** window.
 
-## Still stuck?
+## Reporting a problem
 
-[Open an issue](https://github.com/o51r15/StaticFree/issues) with what you did, what you
-expected, and the lines from the log around the time it happened. Remove your Plex token if it
-appears anywhere.
+Still stuck? **Help → Report a problem** *(admin)* is the quickest way to get it looked at.
+
+1. Say what went wrong, roughly when, and which playlist if it's about one.
+2. Press **Put the report together**. It takes a few seconds: StaticFree checks that the Plex server
+   is answering and gathers background jobs with a problem, failed jobs and errors from the last two
+   days, the activity log, settings, the log file, and what it knows about the playlist you named.
+3. Read the summary. **Send it** files the full report privately with the maintainer under a report
+   ID (like `R-K7QM`) and opens an [issue](https://github.com/o51r15/StaticFree/issues) with the
+   summary only. **Download instead** saves the zip so you can look at it or attach it yourself.
+
+What's never in a report: Plex tokens, PINs, the webhook key and the app's secret key, which are
+removed wherever they appear. Tick **Hide playlist titles and file paths** to swap names for
+placeholders (`title-3`, `folder-2`); the structure stays so the problem can still be followed.
+
+Each install has a random install ID (`I-…`, shown on the page) that only links your reports
+together. Reports you've sent are listed at the bottom of the Help page with their issue links.
+Quote the report ID if you follow up.
+
+You can also [open an issue](https://github.com/o51r15/StaticFree/issues) by hand with what you did,
+what you expected, and the lines from the log around the time it happened. Remove your Plex token if
+it appears anywhere.
